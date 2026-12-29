@@ -31,4 +31,4 @@ It includes a live car park view, event log, K-map and logic equations. Download
 - Yash Kalmegh
 - Kiran Patil
 
-First year, Software Engineering, MIT AOE, Pune
+First year, Software Engineering, MIT AOE, Puneng, MIT AOE, Pune
