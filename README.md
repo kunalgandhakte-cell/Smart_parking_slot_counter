@@ -11,7 +11,7 @@ A Digital Electronics and Logic Design (DELD) project that counts cars entering 
 
 The IR sensors detect vehicles, the servo operates the barrier and the LCD updates the number of free slots. The model has 4 parking slots.
 
-![Hardware model](Smart_parking_slot_counter_image_.jpeg)
+![Hardware model](model.jpeg)
 
 ## Web Simulation
 `Smart_parking_slot_counter.html` simulates a 9-bay car park built with digital logic ICs:
