@@ -23,7 +23,7 @@ The IR sensors detect vehicles, the servo operates the barrier and the LCD updat
 It includes a live car park view, event log, K-map and logic equations. Download the file and open it in a browser.
 
 ## Demo
-[Watch the video](Smart_parking_slot_counter_video.mp4)
+[Watch the video](demo.mp4)
 
 ## Team
 - Kunal Gandhakte
@@ -31,4 +31,4 @@ It includes a live car park view, event log, K-map and logic equations. Download
 - Yash Kalmegh
 - Kiran Patil
 
-First year, Software Engineering, MIT AOE, Puneng, MIT AOE, Pune
+First year, Software Engineering, MIT AOE, Pune
