@@ -26,7 +26,7 @@ It includes a live car park view, event log, K-map and logic equations. Download
 [Watch the video](demo.mp4)
 
 ## Team
-- Kunal Gandhakte
+- **Kunal Gandhakte** (Team Lead)
 - Omkar Parekar
 - Yash Kalmegh
 - Kiran Patil
